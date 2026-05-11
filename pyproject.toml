@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "mimo-multi-agent"
+version = "1.0.0"
+description = "Enterprise Multi-Agent Orchestration Platform powered by MiMo LLM"
+readme = "README.md"
+license = {text = "Built with Love"}
+requires-python = ">=3.10"
+authors = [{name = "hoymanZXZX"}]
+keywords = ["ai", "multi-agent", "orchestration", "mimo", "xiaomi", "llm"]
+
+[project.urls]
+Homepage = "https://github.com/hoymanZXZX/mimo-multi-agent"
+Documentation = "https://github.com/hoymanZXZX/mimo-multi-agent/tree/main/docs"
+Repository = "https://github.com/hoymanZXZX/mimo-multi-agent"
+Issues = "https://github.com/hoymanZXZX/mimo-multi-agent/issues"

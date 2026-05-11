@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiMo Multi-Agent System — Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-icon">🐝</div>
+                <div class="brand-text">
+                    <span class="brand-name">MiMo MAS</span>
+                    <span class="brand-sub">Multi-Agent System</span>
+                </div>
+            </div>
+            <div class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">📊</span>
+                    <span>Overview</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🤖</span>
+                    <span>Agents</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⚡</span>
+                    <span>Workflows</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">💬</span>
+                    <span>Messages</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    <span>Analytics</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="user-avatar">HZ</div>
+                    <div class="user-details">
+                        <span class="user-name">hoymanZXZX</span>
+                        <span class="user-role">Admin</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <h1 class="page-title">Agent Swarm Overview</h1>
+                    <span class="topbar-badge">Live</span>
+                </div>
+                <div class="topbar-right">
+                    <div class="topbar-stat">
+                        <span class="stat-label">Uptime</span>
+                        <span class="stat-value" id="uptime">99.7%</span>
+                    </div>
+                    <div class="topbar-stat">
+                        <span class="stat-label">Region</span>
+                        <span class="stat-value">AP-Southeast</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Stats Row -->
+            <div class="stats-grid">
+                <div class="stat-card stat-purple">
+                    <div class="stat-card-header">
+                        <span class="stat-card-icon">🐝</span>
+                        <span class="stat-card-trend up">+5 this week</span>
+                    </div>
+                    <div class="stat-card-value">47</div>
+                    <div class="stat-card-label">Active Agents</div>
+                </div>
+                <div class="stat-card stat-indigo">
+                    <div class="stat-card-header">
+                        <span class="stat-card-icon">⚡</span>
+                        <span class="stat-card-trend up">+12%</span>
+                    </div>
+                    <div class="stat-card-value">340</div>
+                    <div class="stat-card-label">Daily Workflows</div>
+                </div>
+                <div class="stat-card stat-violet">
+                    <div class="stat-card-header">
+                        <span class="stat-card-icon">🎯</span>
+                        <span class="stat-card-trend up">+8%</span>
+                    </div>
+                    <div class="stat-card-value">1.6B</div>
+                    <div class="stat-card-label">Monthly Tokens</div>
+                </div>
+                <div class="stat-card stat-fuchsia">
+                    <div class="stat-card-header">
+                        <span class="stat-card-icon">🏢</span>
+                        <span class="stat-card-trend up">+2 this month</span>
+                    </div>
+                    <div class="stat-card-value">12</div>
+                    <div class="stat-card-label">Enterprise Teams</div>
+                </div>
+            </div>
+
+            <!-- Main Grid -->
+            <div class="content-grid">
+                <!-- Agent Status Panel -->
+                <div class="panel panel-agents">
+                    <div class="panel-header">
+                        <h2>Agent Swarm Status</h2>
+                        <span class="panel-badge">47 Online</span>
+                    </div>
+                    <div class="agent-list">
+                        <div class="agent-row">
+                            <div class="agent-type-icon" style="background: var(--purple-500);">📋</div>
+                            <div class="agent-info">
+                                <span class="agent-name">Planner Agents</span>
+                                <span class="agent-count">8 instances</span>
+                            </div>
+                            <div class="agent-bar">
+                                <div class="bar-fill" style="width: 72%; background: var(--purple-500);"></div>
+                            </div>
+                            <span class="agent-tokens">280M</span>
+                            <span class="agent-status-dot online"></span>
+                        </div>
+                        <div class="agent-row">
+                            <div class="agent-type-icon" style="background: var(--indigo-500);">🔧</div>
+                            <div class="agent-info">
+                                <span class="agent-name">Coder Agents</span>
+                                <span class="agent-count">15 instances</span>
+                            </div>
+                            <div class="agent-bar">
+                                <div class="bar-fill" style="width: 95%; background: var(--indigo-500);"></div>
+                            </div>
+                            <span class="agent-tokens">520M</span>
+                            <span class="agent-status-dot online"></span>
+                        </div>
+                        <div class="agent-row">
+                            <div class="agent-type-icon" style="background: var(--violet-500);">🔍</div>
+                            <div class="agent-info">
+                                <span class="agent-name">Reviewer Agents</span>
+                                <span class="agent-count">6 instances</span>
+                            </div>
+                            <div class="agent-bar">
+                                <div class="bar-fill" style="width: 55%; background: var(--violet-500);"></div>
+                            </div>
+                            <span class="agent-tokens">195M</span>
+                            <span class="agent-status-dot online"></span>
+                        </div>
+                        <div class="agent-row">
+                            <div class="agent-type-icon" style="background: var(--fuchsia-500);">📚</div>
+                            <div class="agent-info">
+                                <span class="agent-name">Researcher Agents</span>
+                                <span class="agent-count">8 instances</span>
+                            </div>
+                            <div class="agent-bar">
+                                <div class="bar-fill" style="width: 68%; background: var(--fuchsia-500);"></div>
+                            </div>
+                            <span class="agent-tokens">245M</span>
+                            <span class="agent-status-dot online"></span>
+                        </div>
+                        <div class="agent-row">
+                            <div class="agent-type-icon" style="background: var(--purple-400);">🧪</div>
+                            <div class="agent-info">
+                                <span class="agent-name">Tester Agents</span>
+                                <span class="agent-count">6 instances</span>
+                            </div>
+                            <div class="agent-bar">
+                                <div class="bar-fill" style="width: 50%; background: var(--purple-400);"></div>
+                            </div>
+                            <span class="agent-tokens">180M</span>
+                            <span class="agent-status-dot online"></span>
+                        </div>
+                        <div class="agent-row">
+                            <div class="agent-type-icon" style="background: var(--indigo-400);">📝</div>
+                            <div class="agent-info">
+                                <span class="agent-name">Documenter Agents</span>
+                                <span class="agent-count">4 instances</span>
+                            </div>
+                            <div class="agent-bar">
+                                <div class="bar-fill" style="width: 50%; background: var(--indigo-400);"></div>
+                            </div>
+                            <span class="agent-tokens">180M</span>
+                            <span class="agent-status-dot online"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Workflow Activity -->
+                <div class="panel panel-workflows">
+                    <div class="panel-header">
+                        <h2>Active Workflows</h2>
+                        <span class="panel-badge">18 Running</span>
+                    </div>
+                    <div class="workflow-list">
+                        <div class="workflow-item">
+                            <div class="workflow-icon running">▶</div>
+                            <div class="workflow-info">
+                                <span class="workflow-name">API Development Pipeline</span>
+                                <span class="workflow-team">Engineering Team Alpha</span>
+                            </div>
+                            <div class="workflow-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 67%;"></div>
+                                </div>
+                                <span class="progress-text">Step 4/6</span>
+                            </div>
+                            <span class="workflow-tokens">4.2M</span>
+                        </div>
+                        <div class="workflow-item">
+                            <div class="workflow-icon running">▶</div>
+                            <div class="workflow-info">
+                                <span class="workflow-name">Security Audit Scan</span>
+                                <span class="workflow-team">Security Team</span>
+                            </div>
+                            <div class="workflow-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 83%;"></div>
+                                </div>
+                                <span class="progress-text">Step 5/6</span>
+                            </div>
+                            <span class="workflow-tokens">3.8M</span>
+                        </div>
+                        <div class="workflow-item">
+                            <div class="workflow-icon running">▶</div>
+                            <div class="workflow-info">
+                                <span class="workflow-name">Database Migration</span>
+                                <span class="workflow-team">Platform Team</span>
+                            </div>
+                            <div class="workflow-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 33%;"></div>
+                                </div>
+                                <span class="progress-text">Step 2/6</span>
+                            </div>
+                            <span class="workflow-tokens">2.1M</span>
+                        </div>
+                        <div class="workflow-item">
+                            <div class="workflow-icon queued">⏸</div>
+                            <div class="workflow-info">
+                                <span class="workflow-name">Documentation Update</span>
+                                <span class="workflow-team">DevRel Team</span>
+                            </div>
+                            <div class="workflow-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 15%;"></div>
+                                </div>
+                                <span class="progress-text">Step 1/6</span>
+                            </div>
+                            <span class="workflow-tokens">0.8M</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Token Consumption Chart Area -->
+                <div class="panel panel-chart">
+                    <div class="panel-header">
+                        <h2>Token Consumption (7 Days)</h2>
+                        <div class="chart-toggle">
+                            <button class="toggle-btn active">Daily</button>
+                            <button class="toggle-btn">Hourly</button>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <div class="chart-bars">
+                            <div class="chart-bar-group">
+                                <div class="chart-bar" style="height: 65%;"><span class="bar-label">198M</span></div>
+                                <span class="bar-day">Mon</span>
+                            </div>
+                            <div class="chart-bar-group">
+                                <div class="chart-bar" style="height: 80%;"><span class="bar-label">242M</span></div>
+                                <span class="bar-day">Tue</span>
+                            </div>
+                            <div class="chart-bar-group">
+                                <div class="chart-bar" style="height: 55%;"><span class="bar-label">167M</span></div>
+                                <span class="bar-day">Wed</span>
+                            </div>
+                            <div class="chart-bar-group">
+                                <div class="chart-bar" style="height: 92%;"><span class="bar-label">278M</span></div>
+                                <span class="bar-day">Thu</span>
+                            </div>
+                            <div class="chart-bar-group">
+                                <div class="chart-bar" style="height: 100%;"><span class="bar-label">302M</span></div>
+                                <span class="bar-day">Fri</span>
+                            </div>
+                            <div class="chart-bar-group">
+                                <div class="chart-bar" style="height: 40%;"><span class="bar-label">121M</span></div>
+                                <span class="bar-day">Sat</span>
+                            </div>
+                            <div class="chart-bar-group">
+                                <div class="chart-bar" style="height: 30%;"><span class="bar-label">92M</span></div>
+                                <span class="bar-day">Sun</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Activity -->
+                <div class="panel panel-teams">
+                    <div class="panel-header">
+                        <h2>Enterprise Teams</h2>
+                        <span class="panel-badge">12 Active</span>
+                    </div>
+                    <div class="team-list">
+                        <div class="team-item">
+                            <div class="team-avatar" style="background: var(--purple-500);">EA</div>
+                            <div class="team-info">
+                                <span class="team-name">Engineering Alpha</span>
+                                <span class="team-members">24 engineers</span>
+                            </div>
+                            <span class="team-workflows">89 workflows</span>
+                        </div>
+                        <div class="team-item">
+                            <div class="team-avatar" style="background: var(--indigo-500);">ST</div>
+                            <div class="team-info">
+                                <span class="team-name">Security Team</span>
+                                <span class="team-members">12 engineers</span>
+                            </div>
+                            <span class="team-workflows">67 workflows</span>
+                        </div>
+                        <div class="team-item">
+                            <div class="team-avatar" style="background: var(--violet-500);">PT</div>
+                            <div class="team-info">
+                                <span class="team-name">Platform Team</span>
+                                <span class="team-members">18 engineers</span>
+                            </div>
+                            <span class="team-workflows">54 workflows</span>
+                        </div>
+                        <div class="team-item">
+                            <div class="team-avatar" style="background: var(--fuchsia-500);">DR</div>
+                            <div class="team-info">
+                                <span class="team-name">DevRel</span>
+                                <span class="team-members">8 engineers</span>
+                            </div>
+                            <span class="team-workflows">42 workflows</span>
+                        </div>
+                        <div class="team-item">
+                            <div class="team-avatar" style="background: var(--purple-400);">QA</div>
+                            <div class="team-info">
+                                <span class="team-name">QA Team</span>
+                                <span class="team-members">15 engineers</span>
+                            </div>
+                            <span class="team-workflows">38 workflows</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
